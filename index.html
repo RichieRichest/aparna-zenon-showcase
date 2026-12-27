@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta name="robots" content="noindex, nofollow" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>Aparna Zenon 3BHK — Architectural &amp; Interior Showcase</title>
   <meta name="description" content="Tower K 13th Floor · 1,268 sq ft Carpet Area · Photoreal Day & Night Cycles Renders, Interactive 3D Model, and Architect Sheet ID-01." />
   <style>
@@ -123,12 +123,11 @@
       border-radius: 6px;
     }
     .panels {
-      display: grid;
       max-width: 1380px;
       margin: 0 auto;
     }
-    .panels > [role="tabpanel"] {
-      grid-area: 1 / 1;
+    .panels > [role="tabpanel"][hidden] {
+      display: none !important;
     }
     .panel-inner {
       padding: 24px 20px 64px;
@@ -544,14 +543,14 @@
     </section>
 
     <!-- TAB 2: CLOSEUPS -->
-    <section role="tabpanel" id="panel-closeups" aria-labelledby="tab-closeups" hidden="until-found">
+    <section role="tabpanel" id="panel-closeups" aria-labelledby="tab-closeups" hidden>
       <div class="panel-inner">
         <div class="closeup-grid" id="closeup-grid"></div>
       </div>
     </section>
 
     <!-- TAB 3: INTERACTIVE 3D -->
-    <section role="tabpanel" id="panel-3d" aria-labelledby="tab-3d" hidden="until-found">
+    <section role="tabpanel" id="panel-3d" aria-labelledby="tab-3d" hidden>
       <div class="panel-inner">
         <div class="viewer3d-shell">
           <div class="stage-bar">
@@ -570,7 +569,7 @@
     </section>
 
     <!-- TAB 4: ARCHITECT SHEET & BRIEF -->
-    <section role="tabpanel" id="panel-architect" aria-labelledby="tab-architect" hidden="until-found">
+    <section role="tabpanel" id="panel-architect" aria-labelledby="tab-architect" hidden>
       <div class="panel-inner">
         <div class="sheet-card">
           <div class="stage-bar" style="padding:0 0 14px;border-bottom:0;">
@@ -800,7 +799,7 @@
             }
           }
         } else {
-          p.setAttribute('hidden', 'until-found');
+          p.setAttribute('hidden', '');
         }
       }
     }

@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aparna Zenon 3BHK — Architectural &amp; Interior Showcase</title>
+  <meta name="description" content="Tower K 13th Floor · 1,268 sq ft Carpet Area · Photoreal Day & Night Cycles Renders, Interactive 3D Model, and Architect Sheet ID-01." />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --surface: #ffffff;
+      --surface-soft: #f2ede5;
+      --border: #e3dbcf;
+      --ink: #1d1b18;
+      --muted: #686259;
+      --gold: #a98137;
+      --gold-deep: #856223;
+      --gold-soft: #f6efe0;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(29, 27, 24, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--gold-deep); }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(247, 244, 239, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 12px 20px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .badge.gold {
+      background: var(--gold-soft);
+      border-color: #dfd0b0;
+      color: var(--gold-deep);
+    }
+    /* Accessible single-row scrolling tablist per Modern Web Guidance */
+    .tablist {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: inline proximity;
+    }
+    .tablist::-webkit-scrollbar { display: none; }
+    .tablist button[role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      background: transparent;
+      border: 0;
+      padding: 10px 16px 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .tablist button[role="tab"]:hover { color: var(--ink); }
+    .tablist button[role="tab"][aria-selected="true"] {
+      color: var(--gold-deep);
+    }
+    .tablist button[role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--gold);
+    }
+    .tablist button[role="tab"]:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: -2px;
+      border-radius: 6px;
+    }
+    .panels {
+      display: grid;
+      max-width: 1380px;
+      margin: 0 auto;
+    }
+    .panels > [role="tabpanel"] {
+      grid-area: 1 / 1;
+    }
+    .panel-inner {
+      padding: 24px 20px 64px;
+    }
+
+    /* Featured Day/Night Comparison Stage */
+    .stage-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .stage-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .stage-title h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .stage-title p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:hover { background: #eae3d8; }
+    .btn.active, .btn.primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #fff;
+    }
+    .btn.primary:hover { background: var(--gold-deep); }
+
+    .compare-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #141311;
+      overflow: hidden;
+      user-select: none;
+      --split: 50%;
+    }
+    .compare-box.square { aspect-ratio: 1 / 1; max-height: 76vh; margin: 0 auto; }
+    .compare-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      pointer-events: none;
+    }
+    .compare-box img.layer-night {
+      clip-path: inset(0 0 0 var(--split));
+    }
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--split);
+      width: 2px;
+      background: #fff;
+      box-shadow: 0 0 12px rgba(0,0,0,0.65);
+      pointer-events: none;
+      transform: translateX(-1px);
+    }
+    .compare-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2.5px solid #fff;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .compare-tag {
+      position: absolute;
+      top: 14px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(20, 19, 17, 0.72);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+    }
+    .compare-tag.day { left: 14px; }
+    .compare-tag.night { right: 14px; }
+    .compare-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 5;
+    }
+    .compare-range:focus-visible + .compare-divider .compare-knob {
+      outline: 3px solid #fff;
+      outline-offset: 3px;
+    }
+
+    /* Zone Filter Chips */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: var(--gold); color: var(--ink); }
+    .chip.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+
+    /* Room Card Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      text-align: left;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      border-color: #cfc3ae;
+    }
+    .card.selected {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      background: #1c1b19;
+    }
+    .card-body {
+      padding: 10px 12px 12px;
+    }
+    .card-zone {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+    .card-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+
+    /* Closeups Grid */
+    .closeup-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 20px;
+    }
+    .closeup-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .closeup-head {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .closeup-head h3 { margin: 0; font-size: 15px; }
+    .closeup-head p { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+
+    /* 3D Viewer Frame */
+    .viewer3d-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .viewer3d-frame {
+      width: 100%;
+      height: min(78vh, 760px);
+      border: 0;
+      display: block;
+      background: #14161a;
+    }
+
+    /* Architect Sheet & Brief */
+    .sheet-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .sheet-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+    .prose {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      max-width: 980px;
+    }
+    .prose h2 { margin-top: 0; font-size: 22px; letter-spacing: -0.02em; }
+    .prose h3 {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 16.5px;
+      color: var(--gold-deep);
+    }
+    .prose ul, .prose ol { padding-left: 20px; }
+    .prose li { margin-bottom: 6px; }
+    .prose code {
+      background: var(--surface-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    /* Native Modal Lightbox per Modern Web Guidance */
+    dialog#lightbox {
+      border: 1px solid #333;
+      border-radius: 14px;
+      background: #121110;
+      color: #f5f2ec;
+      padding: 12px;
+      max-width: 96vw;
+      max-height: 94vh;
+    }
+    dialog#lightbox:modal { overscroll-behavior: contain; }
+    dialog#lightbox::backdrop {
+      background: rgba(10, 9, 8, 0.82);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .lb-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .lb-bar h1 { margin: 0; font-size: 14.5px; font-weight: 600; }
+    dialog#lightbox img {
+      max-width: 92vw;
+      max-height: 82vh;
+      display: block;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 680px) {
+      .closeup-grid { grid-template-columns: 1fr; }
+      .prose { padding: 18px; }
+      .topbar-inner { padding: 10px 14px 0; }
+      .panel-inner { padding: 16px 14px 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <h1>Aparna Zenon 3BHK — Design Showcase</h1>
+          <p>Tower K, 13th Floor (South-East Corner) · 1,268 sq ft Carpet Area · 9'-2½" Clear Ceiling</p>
+        </div>
+        <div class="badges">
+          <span class="badge gold">60 Day &amp; Night Cycles Renders</span>
+          <span class="badge">Sheet ID-01 Included</span>
+          <span class="badge">Interactive 3D Model</span>
+        </div>
+      </div>
+
+      <div class="tablist" role="tablist" aria-label="Showcase sections">
+        <button type="button" role="tab" id="tab-rooms" aria-selected="true">Room Tour (Day / Night)</button>
+        <button type="button" role="tab" id="tab-closeups" aria-selected="false">Craft Closeups</button>
+        <button type="button" role="tab" id="tab-3d" aria-selected="false">Interactive 3D Model</button>
+        <button type="button" role="tab" id="tab-architect" aria-selected="false">2D Plan &amp; Architect Notes</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="panels">
+    <!-- TAB 1: ROOM TOUR -->
+    <section role="tabpanel" id="panel-rooms" aria-labelledby="tab-rooms">
+      <div class="panel-inner">
+        <div class="stage-card">
+          <div class="stage-bar">
+            <div class="stage-title">
+              <h2 id="stage-title">From the Entrance</h2>
+              <p id="stage-caption">Drag the golden slider to compare Daylight vs. Night lighting.</p>
+            </div>
+            <div class="controls">
+              <button type="button" class="btn active" id="mode-split">Split Slider</button>
+              <button type="button" class="btn" id="mode-day">Day</button>
+              <button type="button" class="btn" id="mode-night">Night</button>
+              <button type="button" class="btn" id="btn-prev">← Prev</button>
+              <button type="button" class="btn" id="btn-next">Next →</button>
+              <button type="button" class="btn primary" id="btn-full">Fullscreen</button>
+            </div>
+          </div>
+
+          <div class="compare-box" id="main-compare">
+            <img id="img-day" src="" alt="Daytime render" />
+            <img id="img-night" class="layer-night" src="" alt="Nighttime render" />
+            <span class="compare-tag day" id="tag-day">DAYLIGHT</span>
+            <span class="compare-tag night" id="tag-night">NIGHT</span>
+            <input type="range" id="main-slider" class="compare-range" min="0" max="100" value="50" aria-label="Compare daylight and nighttime lighting" />
+            <div class="compare-divider" id="main-divider">
+              <div class="compare-knob" aria-hidden="true">↔</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row" id="zone-filters"></div>
+        <div class="grid" id="room-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CLOSEUPS -->
+    <section role="tabpanel" id="panel-closeups" aria-labelledby="tab-closeups" hidden="until-found">
+      <div class="panel-inner">
+        <div class="closeup-grid" id="closeup-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: INTERACTIVE 3D -->
+    <section role="tabpanel" id="panel-3d" aria-labelledby="tab-3d" hidden="until-found">
+      <div class="panel-inner">
+        <div class="viewer3d-shell">
+          <div class="stage-bar">
+            <div class="stage-title">
+              <h2>Interactive Baked-Lighting 3D Walkthrough</h2>
+              <p>Orbit, inspect rooms, toggle ceiling cutaway, and measure exact dimensions directly in your browser.</p>
+            </div>
+            <div class="controls">
+              <a class="btn primary" href="viewer3d.html" target="_blank" rel="noopener">Open Fullscreen 3D ↗</a>
+              <a class="btn" href="aparna_zenon.glb" download>Download .GLB</a>
+            </div>
+          </div>
+          <iframe id="frame-3d" class="viewer3d-frame" title="Aparna Zenon 3D Interactive Model" data-src="viewer3d.html"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ARCHITECT SHEET & BRIEF -->
+    <section role="tabpanel" id="panel-architect" aria-labelledby="tab-architect" hidden="until-found">
+      <div class="panel-inner">
+        <div class="sheet-card">
+          <div class="stage-bar" style="padding:0 0 14px;border-bottom:0;">
+            <div class="stage-title">
+              <h2>Sheet ID-01 — Furniture, Clearances, Lighting &amp; Mirrors</h2>
+              <p>Exact interior dimensions, walkway clearances, 8-light ceiling spine, and mirror schedule (M1–M6).</p>
+            </div>
+            <div class="controls">
+              <a class="btn primary" href="media/plans/architect_2d_plan.svg" target="_blank" rel="noopener">Open Crisp Vector SVG ↗</a>
+              <a class="btn" href="media/plans/architect_2d_plan.jpg" download>Download PNG/JPG</a>
+            </div>
+          </div>
+          <img src="media/plans/architect_2d_plan.svg" alt="Sheet ID-01 architectural furniture, lighting, and mirror plan" loading="lazy" />
+        </div>
+
+        <div class="sheet-card">
+          <div class="stage-bar" style="padding:0 0 14px;border-bottom:0;">
+            <div class="stage-title">
+              <h2>6-Panel Blueprint Verification Overlay</h2>
+              <p>Builder's plan, owner's color-coded sketch, and 3D model top view registered to scale.</p>
+            </div>
+            <div class="controls">
+              <a class="btn" href="media/plans/blueprint_overlay.jpg" target="_blank" rel="noopener">Open Full Size ↗</a>
+            </div>
+          </div>
+          <img src="media/plans/blueprint_overlay.jpg" alt="Blueprint verification overlay" loading="lazy" />
+        </div>
+
+        <article class="prose">
+          <h2>Aparna Zenon 3BHK: architect recommendations</h2>
+<p>For the owner, architect and contractor. Read it beside <code>architect_2d_plan.png</code> (sheet ID-01). Positions are in inches from the model&#x27;s origin, the bottom-left outer corner on the plan. Verify all of them on site.</p>
+<p><strong>Area modelled:</strong> 1,268 sq ft of clear floor, including the balcony (53) and utility (50). Ceiling 9&#x27;-2½&quot;.</p>
+<p><strong>Where the flat sits:</strong> Tower K, south-east corner, matched from the owner&#x27;s marked site plan. North is up on that plan and it agrees with satellite imagery. The entrance faces <strong>west</strong>, the balcony <strong>east</strong>, the master bedroom and utility <strong>south</strong>, and Bedrooms 1 and 2 <strong>north</strong>. On the 2D plan, east is up and north is left.</p>
+<h3>Settle these four things first</h3>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Question</th><th>Who</th><th>Why it comes first</th></tr></thead><tbody>
+<tr><td>1</td><td>Is there a column, beam drop or conduit in the kitchen/hall partition?</td><td>Structural engineer</td><td>The whole open plan depends on removing it. The builder&#x27;s plan hatches this wall differently from the solid walls, which suggests a light partition. That is a drawing convention, not proof.</td></tr>
+<tr><td>2</td><td>Will the society and builder allow the partition and wet-point changes?</td><td>Owner</td><td>Needed before demolition.</td></tr>
+<tr><td>3</td><td>Where do the AC indoor units go?</td><td>HVAC contractor</td><td>The builder&#x27;s electrical plan puts one on the dining wall where the crockery unit now stands floor to ceiling, and one on the living wall where the sofa mirror hangs.</td></tr>
+<tr><td>4</td><td>Can the wash basin on the family room&#x27;s fireplace wall be capped?</td><td>Plumber</td><td>The fireplace wall covers it.</td></tr>
+</tbody></table></div>
+<h3>Where this plan departs from the brief</h3>
+<div class="table-wrap"><table><thead><tr><th>Brief</th><th>Drawn</th><th>Reason</th></tr></thead><tbody>
+<tr><td>Island about 7&#x27;-0&quot; long</td><td><strong>6&#x27;-0&quot;</strong> x 2&#x27;-8&quot;</td><td>At 7&#x27;-0&quot; the kitchen entry past the fridge closes up. At 6&#x27;-0&quot;, moved 6&quot; towards the table, it is 34&quot;, and four stools still get 18&quot; each.</td></tr>
+<tr><td>Queen or full bed, Bedroom 2</td><td><strong>Full, 54&quot;</strong></td><td>The window seat and the door swing use the same 11&#x27;-2&quot; of wall. A queen leaves about 2&quot; beside the seat.</td></tr>
+<tr><td>Pooja 6&#x27;-5&quot; wide</td><td><strong>5&#x27;-9&quot;</strong> pantry</td><td>Keeps the hall wall straight. The builder&#x27;s own room widths do not add up here, so measure this one.</td></tr>
+<tr><td>Fireplace &quot;wall-to-wall&quot;</td><td>Stone is wall-to-wall, but the <strong>projection is 85&quot;</strong> in the middle</td><td>The bedroom doors open at both ends of that wall. A full-width projection would narrow both doorways.</td></tr>
+</tbody></table></div>
+<h3>Circulation: what works and what is tight</h3>
+<ul>
+<li><strong>Entry walk is 44&quot; wide</strong> between the TV unit and sofa. Keep it clear. It is what makes an 11&#x27;-0&quot; room feel generous.</li>
+<li><strong>Kitchen work aisle is 60&quot;.</strong> That is comfortable for two cooks.</li>
+<li><strong>Kitchen entry is 34&quot;</strong>, now that the island has moved 6&quot; towards the table. Still specify a counter-depth fridge of 25&quot; or less with a flush handle.</li>
+<li><strong>Fireplace seating:</strong> a three-module sofa, 6&#x27;-2&quot; long and 3&#x27;-0&quot; deep with a 4&#x27;-0&quot; chaise. That is the largest size that keeps both bedroom doors easy to reach (about 27&quot; past each end). Many modular sofas like this are around 10 ft long, so check the size before ordering, or buy two modules. Behind it is 32&quot; to the prayer cabinet, and the chaise is 34&quot; from the fire. Follow the fire maker&#x27;s clearance for fabric.</li>
+<li><strong>Pantry door:</strong> a 20&quot; frosted glass leaf in a 24&quot; opening. It opens flat along the prayer cabinet, so the pantry aisle stays clear. If the wall is open anyway, ask for a 30&quot; opening.</li>
+<li><strong>Curio to table is 32&quot;</strong>, but only about 20&quot; with the near chairs tucked in. Use sliding or lift-up doors on the lower buffet, not wide hinged ones.</li>
+<li><strong>Table to island is 38&quot;</strong>, about 16&quot; once chairs and stools are both tucked in, so nobody can pass between them when people are seated. Do not move the island any closer. If you often seat eight, choose backless stools that slide fully under the counter.</li>
+<li><strong>Bedroom 2, bed to wardrobe is 28&quot;.</strong> Use sliding wardrobe doors here. Hinged doors would hit the bed.</li>
+</ul>
+<p>Tape these footprints on the bare floor and walk them for ten minutes before ordering joinery.</p>
+<h3>Sun, privacy and outlook</h3>
+<p>Direct sun reaching each window, with the neighbouring towers included. Worked out for your <strong>13th floor</strong>. Compass words in this section are true directions.</p>
+<div class="table-wrap"><table><thead><tr><th>Window</th><th>March</th><th>June</th><th>December</th><th>What to do</th></tr></thead><tbody>
+<tr><td>Master, south</td><td>9 h</td><td>none</td><td>8½ h</td><td>Add a blackout lining to the curtain. Low winter sun will fade the seat cushion, so choose a UV-stable fabric.</td></tr>
+<tr><td>Utility, south</td><td>10 h</td><td>none</td><td>9 h</td><td>Best place to dry clothes. Keep detergents and oils out of the sun.</td></tr>
+<tr><td>Kitchen, east</td><td>5 h</td><td>4 h</td><td>4 h</td><td>Bright mornings. Use a heat-resistant film, not a blind, because the hob is beside it.</td></tr>
+<tr><td>Balcony door, east</td><td>2 h</td><td>1 h</td><td>2 h</td><td>Early sun only, before about 9:30. Tower H and the slab above shade it later, so it stays usable.</td></tr>
+<tr><td>Living, west light well</td><td>under ½ h</td><td>none</td><td>1 h</td><td>It faces a wall about 9½ ft away. Treat it as a dim room and light it well.</td></tr>
+<tr><td>Bedroom 2, east</td><td>4½ h</td><td>5 h</td><td>1½ h</td><td>The sunny window of the two. Line the curtain over the seat.</td></tr>
+<tr><td>Bedrooms 1 and 2, north</td><td>none</td><td>shallow only</td><td>none</td><td>They face the next flat about <strong>11 ft</strong> away.</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Bedrooms 1 and 2 need privacy more than shade.</strong> The voile behind the curtain is drawn closed here. For more privacy, add frosted film on the lower half of the glass. Both desks sit at these windows, so the light is even and glare-free for screens.</li>
+<li><strong>The living room window looks into the light well.</strong> Reeded or frosted glass keeps the light and hides the wall. Mirror M2 should not be angled to reflect it.</li>
+<li><strong>The best view is east and south-east</strong>, over the lawn beside Tower H and the southern gardens. Keep the balcony rail glass, and keep the dining table on its present line.</li>
+<li><strong>Put AC outdoor units on the south ledge</strong> by the master bath and the north ledge between the two bathrooms, as the builder&#x27;s plan shows.</li>
+</ul>
+<p>These hours come from tower outlines on the site plan and 33 floors at an assumed 10 ft each. Treat them as good to about half an hour.</p>
+<h3>Prayer cabinet</h3>
+<ul>
+<li><strong>54&quot; x 24&quot;, facing the front door</strong>, so you face <strong>east</strong> while praying. Three glass sides; the beige panelled side is fixed to the pantry wall. It doubles as a slim divider between the hall and the dining room.</li>
+<li><strong>Use 10 mm toughened, laminated glass</strong> with polished edges, fixed at the plinth and the ceiling. The short end is the door. People will walk past on three sides, so do not use ordinary float glass.</li>
+<li><strong>Lamps with flames need air.</strong> Leave a 1&quot; gap at the top of the glass door, fit a non-combustible top (stone), and keep any flame well below the canopy lights. Use LED diyas when nobody is in the room.</li>
+<li><strong>Statue and stone plinth:</strong> ask the maker for the weight before the plinth is built. A statue about 4 ft tall can be very heavy in stone or crystal, so consider cast resin. The glass must not carry any of it.</li>
+</ul>
+<h3>Curtains</h3>
+<p>Off-white ripple-fold curtains run wall to wall and ceiling to floor in the living room, dining room and all three bedrooms. The model shows them half open.</p>
+<ul>
+<li><strong>Hide the track in the ceiling.</strong> Form a slot 4&quot; wide and at least 2½&quot; deep against the wall, before the ceiling is painted. It needs a false ceiling or a boxed drop there, because the slab itself cannot be cut.</li>
+<li><strong>Keep 4&quot; clear behind furniture.</strong> Both study desks, the master desk and both window seats now stand off the wall, so the cloth falls straight to the floor.</li>
+<li><strong>The living room curtain stops at the entry switch plate.</strong> The main door is on the same wall, and a curtain there would catch in it.</li>
+<li><strong>None in the kitchen, utility or baths.</strong> The hob is 6&quot; from its window. Use film or a roller blind in the baths if you want privacy.</li>
+<li><strong>Order about 2.2 times the track width in cloth</strong>, with a sheer behind it in Bedrooms 1 and 2. Off-white shows dust, so choose a washable polyester-linen blend.</li>
+</ul>
+<h3>Mirrors</h3>
+<p>A mirror helps when it reflects a window or a long view. It hurts when it reflects clutter, a ceiling light or a TV.</p>
+<div class="table-wrap"><table><thead><tr><th>Mark</th><th>Place it</th><th>What it should reflect</th></tr></thead><tbody>
+<tr><td>M1</td><td>Two 12&quot; strips either side of the TV</td><td>The sofa side. Slim strips avoid seeing yourself while watching.</td></tr>
+<tr><td>M2</td><td>Triptych above the sofa, 88&quot; x 48&quot;, bottom at 40&quot;</td><td>The entry wall. It widens the 11&#x27;-0&quot; room as you walk in. It also faces the TV, so choose a <strong>bronze or antiqued tint</strong> if screen reflections bother you.</td></tr>
+<tr><td>M3</td><td>Full-height panel, 25&quot; x 90&quot;, beside the master door</td><td>The fireplace, so the glow reads on both sides of the hall.</td></tr>
+<tr><td>M4</td><td>Back of the buffet recess, 36&quot; to 57&quot; above the floor</td><td>Island pendants and the kitchen window. Highest value for its cost.</td></tr>
+<tr><td>M5</td><td>One wardrobe door per bedroom</td><td>A window, never the bed head-on.</td></tr>
+<tr><td>M6</td><td>Beauty bar and baths</td><td>Backlit at 3000K, CRI 90 or higher, so make-up colours are true.</td></tr>
+</tbody></table></div>
+<p>Use 6 mm silvered safety-backed glass. Fix M2 and M3 mechanically as well as with adhesive.</p>
+<h3>Space gains that cost little</h3>
+<ol>
+<li><strong>Use the 26&quot; above the windows.</strong> Lofts run over the kitchen for things used twice a year.</li>
+<li><strong>Make the bed drawers work.</strong> With 28&quot; to 30&quot; beside a bed, drawers over 24&quot; deep will not open fully. Put deep drawers at the foot and shallow ones at the sides, or use a lift-up base.</li>
+<li><strong>Keep the pantry shelves at 11&quot;.</strong> Deeper shelves would reduce the 22&quot; aisle and hide stock.</li>
+<li><strong>Hang, don&#x27;t stand.</strong> Wall-hung WCs, floating vanities and a floating TV unit all show more floor, which makes small rooms look larger.</li>
+<li><strong>Run one floor throughout.</strong> The same marble through every doorway, with no threshold strips, removes the visual breaks. Lay 4&#x27;-0&quot; slabs and align the joints with the light line.</li>
+<li><strong>Fit sliding shower screens in Baths 1 and 2.</strong> The open bathroom door comes within about 4&quot; of the shower front, so a hinged glass door would hit it. The model shows sliding screens in all three baths.</li>
+<li><strong>Use lift-up seats on the Bedroom 2 window seat.</strong> The bed is only about 8&quot; away, so the two nearest drawers cannot open fully.</li>
+<li><strong>Swap two swing doors for pocket or sliding doors</strong> if walls are being rebuilt: the master bath first, then the utility.</li>
+</ol>
+<h3>Kitchen, gas and ventilation</h3>
+<ul>
+<li><strong>The hob edge is 6&quot; from window KW4.</strong> No curtain or blind there, and fix the nearest sash shut. A draught can blow out a low flame.</li>
+<li><strong>Duct the hood outside.</strong> Recirculating filters struggle in an open plan with everyday tempering and frying. Aim for 1,000 m³/h or more, with a quiet low setting. The model uses a 24&quot; pull-out (telescopic) hood inside a white wall cabinet, 30&quot; above the hob. Pull the visor out when cooking, check the hob maker&#x27;s minimum height, and leave a front panel that opens for the duct and filters.</li>
+<li><strong>The utility stove is the right place for heavy frying.</strong> Keep its grille open, because an enclosed 54&quot; utility with gas needs permanent ventilation. Extend the LPG detector to cover it.</li>
+<li><strong>Hang laundry clear of the flame.</strong> The ceiling rack is drawn above the aisle, not above the burners. Do not dry clothes while cooking.</li>
+</ul>
+<h3>Lighting</h3>
+<ul>
+<li><strong>One line of eight fixtures</strong>, 5&#x27;-6&quot; off the TV wall and 4&#x27;-2&quot; apart. The first sits 1&#x27;-8&quot; from the entrance wall.</li>
+<li><strong>Ribbon light:</strong> one 42&quot; acrylic ribbon inside the prayer cabinet, fixed to its canopy, about 5&quot; above the statue. Keep it to 900 lumens or less so the statue is not washed out. The dining table is lit by the row of ceiling fixtures; add a dimmer for that end of the row.</li>
+<li><strong>Balcony chandelier:</strong> 28&quot; wide on a rigid stem, lowest point 80&quot;. It must be rated for outdoor use (IP44 or better) and bolted to the slab. Check wind sway at this height.</li>
+<li><strong>Island pendants:</strong> three, bottoms at 68&quot;, about 32&quot; above the counter.</li>
+<li><strong>Bulb output is set to 3,000 lumens each, as requested.</strong> The model has 46 ceiling and feature fittings plus 11 bedside, desk and vanity lamps at that level, about 171,000 lumens in all. The ribbon light is set to 900 lumens and the five balcony pucks to 800 each. A flat this size usually needs 30,000 to 45,000. Put every circuit on a dimmer, or plan for 800 to 1,000 lumens in the pendants and downlights and keep 3,000 for the eight main fixtures. Bedside and desk lamps are comfortable at 400 to 500.</li>
+<li><strong>Set up four scenes:</strong> all lights for cleaning and guests; evening (pendants 35%, main lights 12%, coves and fire on); film (coves only); night path (coves at 10%). The night and evening renders show the first two.</li>
+<li><strong>Put the balcony on its own dimmer:</strong> five puck lights and the chandelier.</li>
+<li><strong>Separate the circuits:</strong> spine, table, island, downlights, coves, balcony. Use the same colour temperature in all of them.</li>
+</ul>
+<h3>Materials</h3>
+<ul>
+<li><strong>White marble stains.</strong> Turmeric, lemon and oil will mark a real marble island within weeks. Use quartz or sintered stone with the same veining on the island, counters and dining table. Keep natural marble for the fireplace wall and floors.</li>
+<li><strong>Marble floors need a penetrating sealer</strong> on laying, then yearly. Use a honed finish in the kitchen zone, since polished marble is slippery when wet.</li>
+<li><strong>Island, kitchen counters, hob wall and balcony panel:</strong> white stone with gold veins. Use sintered stone or porcelain. Natural marble stains in the kitchen and dulls outdoors.</li>
+<li><strong>Cabinet paint, two colours.</strong> Beige #CDBB9F: every lower cabinet, vanity, desk, window seat and drawer, the oven and fridge surround and most wardrobes. White #F1EFE9: every upper cabinet, the pantry and utility shelves, the TV drawers and the table base. Rooms with only full-height cabinets have one in white: the window-side wardrobe in the master, and the wardrobe by the desk in Bedroom 2. All Bedroom 1 cabinets are beige. Specify a satin PU finish and approve sprayed samples in your own light, because screens change these colours.</li>
+<li><strong>Panels:</strong> the TV wall and prayer cabinet are beige #D8C9B0. The Bedroom 2 window wall is beige #DCCDB3.</li>
+<li><strong>Living in it now, renting it later:</strong> choose PU over lacquer and porcelain over marble, and keep some of each paint for repairs.</li>
+<li><strong>Cabinet cores in the kitchen and utility:</strong> paint or laminate on BWP-grade ply, edge-banded on all sides. Solid maple will move in the monsoon.</li>
+<li><strong>Brushed gold:</strong> specify PVD coating, not lacquer, especially on taps and long pulls. Order it all from one finish batch.</li>
+</ul>
+<h3>Electrical and services</h3>
+<ul>
+<li>The fireplace projection is 6½&quot; deep. Confirm the insert&#x27;s depth, clearances and a dedicated circuit before framing. Do not chase the 5&quot; bathroom wall behind it.</li>
+<li>Keep access to the 16&quot; balcony shaft. The lit panel on that wall stops short of it on purpose.</li>
+<li>The builder&#x27;s plan shows side-wall sprinklers in the living, family and dining rooms. No tall joinery may block them. Have the fire consultant check the crockery unit and TV wall.</li>
+<li>The distribution board is by the main door on the TV wall. The TV unit starts 48&quot; from the entrance wall, which leaves it reachable.</li>
+</ul>
+<h3>Order of work</h3>
+<ol>
+<li>Structural check and approvals.</li>
+<li>Site measurement, then update this model with the real numbers.</li>
+<li>Demolition, then AC, plumbing, gas and electrical first fix.</li>
+<li>Floors, wall finishes, ceiling points.</li>
+<li>Final measurement for joinery, taken after plaster.</li>
+<li>Joinery, stone tops, then mirrors and fittings last.</li>
+</ol>
+<hr />
+<p>Surroundings in the renders use satellite imagery (Esri, Maxar, Earthstar Geographics) and building outlines © OpenStreetMap contributors (ODbL).</p>
+          <hr />
+          <h2>Outdoor model: what is known and what is guessed</h2>
+<p>Credit: imagery Esri, Maxar, Earthstar Geographics; buildings OpenStreetMap contributors (ODbL).</p>
+<h3>From the site plan or satellite</h3>
+<ul>
+<li>Roads, drives, kerb lines, walkways, grass-block fire driveways, lawns, planting beds, decks, pools and courts: traced over the plan (about 0.3 m accuracy per pixel, 0.5 m in practice).</li>
+<li>Tree and palm positions in the southern half (read by eye) and northern half (matched to the plan&#x27;s symbols), and which are palms, flowering, clipped or round.</li>
+<li>Two tennis courts between L and G, one beside J, half basketball court, football pitch, play area, chess squares, stepping logs, boulders, brown square with corner seats: position and size.</li>
+<li>Tower footprints and balcony positions, from the plan; tower positions also agree with the satellite image.</li>
+<li>Boundary wall line: plan edge, which matches the fence line in the satellite image.</li>
+<li>Blue and white metal sheds, new towers to the east, scrub trees and open land: read from the satellite image (older than today, taken during construction).</li>
+<li>Pylons: the plan draws them on five pads, the satellite shows bare garden soil and no pylon at any of them, so none are built and the pads are lawn.</li>
+</ul>
+<h3>Guesses</h3>
+<ul>
+<li>Species, tree heights, leaf and flower colours (white and pink blossom on the pale plan trees; magenta beds do follow the plan).</li>
+<li>Lamp posts (all positions, 4 m tall), benches (all positions), court fences, nets and play equipment models, pergola and pavilion design, parked cars other than the few drawn.</li>
+<li>Tower window layout, railings (glass with a dark rail), brown vertical bands, porches, roof rooms, tanks, 33 floors, 3.05 m storeys.</li>
+<li>Paving pattern and colours, wall height (2.3 m), road markings (the plan shows none that can be read).</li>
+<li>Heights of the neighbours outside the project, shed heights, house colours, bushes on the open land to the east.</li>
+<li>The canal the plan draws west of the road is not built: the satellite shows trees and sand there.</li>
+<li>The satellite shows a white oval (about 23 x 11 m) near the south-east bend of the drive that the plan does not have; it is not built.</li>
+</ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" closedby="any" aria-labelledby="lb-title">
+    <div class="lb-bar">
+      <h1 id="lb-title">Full Resolution Render</h1>
+      <div class="controls">
+        <button type="button" class="btn" id="lb-toggle">Switch to Night</button>
+        <form method="dialog"><button type="submit" class="btn primary" autofocus>Close</button></form>
+      </div>
+    </div>
+    <img id="lb-img" src="" alt="Full resolution view" />
+  </dialog>
+
+  <script>
+    const VIEWS = [{"id": "entry_hero", "title": "From the Entrance", "zone": "Living & Family", "caption": "Open sightline from the main door past the built-in sofa, fireplace glow, and east balcony.", "day": "media/day/entry_hero.jpg", "night": "media/night/entry_hero.jpg", "hasNight": true}, {"id": "living_sofa", "title": "Living \u2014 Built-in Sofa & Mirrors", "zone": "Living & Family", "caption": "Light-brown built-in U-sofa with brushed-gold triptych mirror (M2) widening the 11'0\" room.", "day": "media/day/living_sofa.jpg", "night": "media/night/living_sofa.jpg", "hasNight": true}, {"id": "living_tv", "title": "Living \u2014 TV Wall & Mirror Flanks", "zone": "Living & Family", "caption": "Fluted beige & maple floating TV console with 12\" gold-trimmed flanking mirrors (M1).", "day": "media/day/living_tv.jpg", "night": "media/night/living_tv.jpg", "hasNight": true}, {"id": "family_fireplace", "title": "Family \u2014 Marble Fireplace Wall", "zone": "Living & Family", "caption": "Wall-to-wall white veined marble hearth with linear electric fireplace and modular chaise.", "day": "media/day/family_fireplace.jpg", "night": "media/night/family_fireplace.jpg", "hasNight": true}, {"id": "dining_table", "title": "Dining \u2014 Eight-Seater Marble Table", "zone": "Dining & Kitchen", "caption": "White stone dining table (82\"\u00d738\") for eight opposite the full-height crockery wall.", "day": "media/day/dining_table.jpg", "night": "media/night/dining_table.jpg", "hasNight": true}, {"id": "dining_island", "title": "Dining & Waterfall Island", "zone": "Dining & Kitchen", "caption": "Open 19'9\"\u00d711'0\" pavilion linking the dining table, 6'0\" waterfall island, and four gold stools.", "day": "media/day/dining_island.jpg", "night": "media/night/dining_island.jpg", "hasNight": true}, {"id": "dining_curio", "title": "Dining \u2014 Crockery & Mirror Recess", "zone": "Dining & Kitchen", "caption": "Floor-to-ceiling maple & illuminated glass curio with mirrored buffet backsplash (M4).", "day": "media/day/dining_curio.jpg", "night": "media/night/dining_curio.jpg", "hasNight": true}, {"id": "kitchen", "title": "Modular Kitchen", "zone": "Dining & Kitchen", "caption": "Two-tone beige & white cabinetry with long brushed-gold pulls, 4-burner hob, and east window.", "day": "media/day/kitchen.jpg", "night": "media/night/kitchen.jpg", "hasNight": true}, {"id": "kitchen_tall", "title": "Kitchen \u2014 Fridge & Oven Tower", "zone": "Dining & Kitchen", "caption": "Counter-depth refrigerator bay beside built-in oven and microwave tower.", "day": "media/day/kitchen_tall.jpg", "night": "media/night/kitchen_tall.jpg", "hasNight": true}, {"id": "pantry", "title": "Walk-In Pantry", "zone": "Pantry, Prayer & Beauty", "caption": "U-shaped 11\" pantry shelving inside the converted alcove with 22\" clear aisle.", "day": "media/day/pantry.jpg", "night": "media/night/pantry.jpg", "hasNight": true}, {"id": "pantry_worship_beauty", "title": "Pantry Door & Prayer Hallway", "zone": "Pantry, Prayer & Beauty", "caption": "20\" frosted-glass pantry door beside the 3-sided glass prayer cabinet.", "day": "media/day/pantry_worship_beauty.jpg", "night": "media/night/pantry_worship_beauty.jpg", "hasNight": true}, {"id": "worship", "title": "Glass Prayer Cabinet", "zone": "Pantry, Prayer & Beauty", "caption": "54\"\u00d724\" toughened-glass east-facing worship cabinet with marble murti and warm ribbon light.", "day": "media/day/worship.jpg", "night": "media/night/worship.jpg", "hasNight": true}, {"id": "beauty_bar", "title": "Master Foyer \u2014 Beauty Bar", "zone": "Pantry, Prayer & Beauty", "caption": "Built-in maple vanity desk (50\"\u00d718\") with backlit 3000K gold-framed mirror (M6).", "day": "media/day/beauty_bar.jpg", "night": "media/night/beauty_bar.jpg", "hasNight": true}, {"id": "master_bedroom", "title": "Master Bedroom", "zone": "Bedrooms", "caption": "King built-in storage bed, floor-to-ceiling His & Hers wardrobes, and south window nook.", "day": "media/day/master_bedroom.jpg", "night": "media/night/master_bedroom.jpg", "hasNight": true}, {"id": "master_nook", "title": "Master \u2014 Window Couch & Lounge", "zone": "Bedrooms", "caption": "Built-in window seat and two-chair lounge overlooking the south-east Aparna Zenon gardens.", "day": "media/day/master_nook.jpg", "night": "media/night/master_nook.jpg", "hasNight": true}, {"id": "bedroom_1", "title": "Bedroom 1", "zone": "Bedrooms", "caption": "Queen built-in storage bed with warm maple wardrobes and integrated mirror door (M5).", "day": "media/day/bedroom_1.jpg", "night": "media/night/bedroom_1.jpg", "hasNight": true}, {"id": "bedroom_1_study", "title": "Bedroom 1 \u2014 Study Desk", "zone": "Bedrooms", "caption": "Glare-free north-window study desk with 4\" hidden curtain track clearance.", "day": "media/day/bedroom_1_study.jpg", "night": "media/night/bedroom_1_study.jpg", "hasNight": true}, {"id": "bedroom_2", "title": "Bedroom 2", "zone": "Bedrooms", "caption": "Full built-in storage bed paired with sliding maple wardrobes and east window seat.", "day": "media/day/bedroom_2.jpg", "night": "media/night/bedroom_2.jpg", "hasNight": true}, {"id": "bedroom_2_study", "title": "Bedroom 2 \u2014 Study & Window Couch", "zone": "Bedrooms", "caption": "Built-in east window bench and north study desk with ripple-fold sheers.", "day": "media/day/bedroom_2_study.jpg", "night": "media/night/bedroom_2_study.jpg", "hasNight": true}, {"id": "master_bath", "title": "Master Bathroom", "zone": "Bathrooms", "caption": "Light marble-look tile, floating maple vanity, backlit gold mirror, and brushed-gold sliding shower.", "day": "media/day/master_bath.jpg", "night": "media/night/master_bath.jpg", "hasNight": true}, {"id": "bath_1", "title": "Bathroom 1", "zone": "Bathrooms", "caption": "Cohesive light-shade fixtures with sliding glass shower screen clearing the swing door.", "day": "media/day/bath_1.jpg", "night": "media/night/bath_1.jpg", "hasNight": true}, {"id": "bath_2", "title": "Bathroom 2", "zone": "Bathrooms", "caption": "Identical modern gold fixtures, wall-hung WC, and backlit vanity mirror.", "day": "media/day/bath_2.jpg", "night": "media/night/bath_2.jpg", "hasNight": true}, {"id": "balcony", "title": "Balcony \u2014 Morning Seating", "zone": "Balcony & Utility", "caption": "East-facing 13th-floor balcony with two bistro chairs overlooking Tower H lawns and courts.", "day": "media/day/balcony.jpg", "night": "media/night/balcony.jpg", "hasNight": true}, {"id": "coffee_station", "title": "Balcony \u2014 Lit Marble Panel", "zone": "Balcony & Utility", "caption": "Backlit veined marble feature panel & greenery beside the balcony door.", "day": "media/day/coffee_station.jpg", "night": "media/night/coffee_station.jpg", "hasNight": true}, {"id": "balcony_in", "title": "Balcony \u2014 Looking Inside", "zone": "Balcony & Utility", "caption": "View back through the 3-track slider into the dining pavilion and spine lighting.", "day": "media/day/balcony_in.jpg", "night": "media/night/balcony_in.jpg", "hasNight": true}, {"id": "balcony_view", "title": "13th-Floor Tower K Outlook", "zone": "Balcony & Utility", "caption": "East and south-east skyline, surrounding Aparna Zenon towers, courts, and landscaped grounds.", "day": "media/day/balcony_view.jpg", "night": "media/night/balcony_view.jpg", "hasNight": true}, {"id": "utility", "title": "Utility \u2014 Laundry & Dishwasher", "zone": "Balcony & Utility", "caption": "Staggered south/west counter housing single-unit washer/dryer and dishwasher.", "day": "media/day/utility.jpg", "night": "media/night/utility.jpg", "hasNight": true}, {"id": "utility_north", "title": "Utility \u2014 Second Gas Stove", "zone": "Balcony & Utility", "caption": "Dedicated 2-burner heavy-cooking counter beside the sunny ventilated south-east grille.", "day": "media/day/utility_north.jpg", "night": "media/night/utility_north.jpg", "hasNight": true}, {"id": "iso_cutaway", "title": "3D Dollhouse Cutaway", "zone": "Plans & Cutaway", "caption": "Full architectural cutaway showing all 13 spaces, continuous marble floor, and zoning.", "day": "media/day/iso_cutaway.jpg", "night": "media/night/iso_cutaway.jpg", "hasNight": true}, {"id": "plan_ortho", "title": "Top-Down Orthographic Render", "zone": "Plans & Cutaway", "caption": "True orthographic ceiling-off render registered directly to the builder's dimensions.", "day": "media/day/plan_ortho.jpg", "night": "media/night/plan_ortho.jpg", "hasNight": true}];
+    const CLOSEUPS = [{"id": "dining_hero", "title": "Dining Pavilion \u2014 Close-Up", "caption": "Stone veining, gold-rimmed table setting, and upholstered chairs.", "day": "media/closeups/dining_hero_day.jpg", "night": "media/closeups/dining_hero_night.jpg", "hasNight": true}, {"id": "dining_centre", "title": "Table Centrepiece & Reflections", "caption": "Warm light interplay across marble, glass, and brushed gold.", "day": "media/closeups/dining_centre_day.jpg", "night": "media/closeups/dining_centre_night.jpg", "hasNight": true}, {"id": "fireside_hero", "title": "Fireside Lounge \u2014 Close-Up", "caption": "Linear electric hearth set into the 6\u00bd\" veined marble projection.", "day": "media/closeups/fireside_hero_day.jpg", "night": "media/closeups/fireside_hero_night.jpg", "hasNight": true}, {"id": "fireside_flames", "title": "Fireplace Insert & Hearth Detail", "caption": "Warm amber flame glow against off-white stone and textured weave.", "day": "media/closeups/fireside_flames_day.jpg", "night": "media/closeups/fireside_flames_night.jpg", "hasNight": true}];
+    const ZONES = ["All", "Living & Family", "Dining & Kitchen", "Pantry, Prayer & Beauty", "Bedrooms", "Bathrooms", "Balcony & Utility", "Plans & Cutaway"];
+
+    // --- Tabs ---
+    const tabs = Array.from(document.querySelectorAll('.tablist [role="tab"]'));
+    const panels = {
+      'tab-rooms': document.getElementById('panel-rooms'),
+      'tab-closeups': document.getElementById('panel-closeups'),
+      'tab-3d': document.getElementById('panel-3d'),
+      'tab-architect': document.getElementById('panel-architect'),
+    };
+
+    function activateTab(tab) {
+      for (const t of tabs) {
+        const selected = t === tab;
+        t.setAttribute('aria-selected', String(selected));
+        const p = panels[t.id];
+        if (selected) {
+          p.removeAttribute('hidden');
+          if (t.id === 'tab-3d') {
+            const frame = document.getElementById('frame-3d');
+            if (frame && !frame.getAttribute('src')) {
+              frame.setAttribute('src', frame.dataset.src);
+            }
+          }
+        } else {
+          p.setAttribute('hidden', 'until-found');
+        }
+      }
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); const n = tabs[(idx + 1) % tabs.length]; n.focus(); activateTab(n); }
+        if (e.key === 'ArrowLeft')  { e.preventDefault(); const n = tabs[(idx - 1 + tabs.length) % tabs.length]; n.focus(); activateTab(n); }
+      });
+    });
+
+    // Sync find-in-page beforematch
+    Object.entries(panels).forEach(([tabId, panel]) => {
+      panel.addEventListener('beforematch', () => activateTab(document.getElementById(tabId)));
+    });
+
+    // --- Room Stage & Day/Night Slider ---
+    let activeZone = 'All';
+    let currentIdx = 0;
+    let viewMode = 'split'; // 'split' | 'day' | 'night'
+
+    const compareBox = document.getElementById('main-compare');
+    const mainSlider = document.getElementById('main-slider');
+    const mainDivider = document.getElementById('main-divider');
+    const imgDay = document.getElementById('img-day');
+    const imgNight = document.getElementById('img-night');
+    const tagDay = document.getElementById('tag-day');
+    const tagNight = document.getElementById('tag-night');
+
+    function setSplit(pct) {
+      compareBox.style.setProperty('--split', pct + '%');
+      mainSlider.value = String(pct);
+    }
+
+    function setMode(mode) {
+      viewMode = mode;
+      document.getElementById('mode-split').classList.toggle('active', mode === 'split');
+      document.getElementById('mode-day').classList.toggle('active', mode === 'day');
+      document.getElementById('mode-night').classList.toggle('active', mode === 'night');
+      const isSplit = mode === 'split';
+      mainDivider.style.display = isSplit ? 'block' : 'none';
+      mainSlider.style.display = isSplit ? 'block' : 'none';
+      if (mode === 'day') {
+        setSplit(100);
+        tagDay.style.display = 'block';
+        tagNight.style.display = 'none';
+      } else if (mode === 'night') {
+        setSplit(0);
+        tagDay.style.display = 'none';
+        tagNight.style.display = 'block';
+      } else {
+        setSplit(50);
+        tagDay.style.display = 'block';
+        tagNight.style.display = 'block';
+      }
+    }
+
+    mainSlider.addEventListener('input', () => {
+      if (viewMode !== 'split') setMode('split');
+      setSplit(mainSlider.value);
+    });
+    document.getElementById('mode-split').addEventListener('click', () => setMode('split'));
+    document.getElementById('mode-day').addEventListener('click', () => setMode('day'));
+    document.getElementById('mode-night').addEventListener('click', () => setMode('night'));
+
+    function filteredViews() {
+      return activeZone === 'All' ? VIEWS : VIEWS.filter((v) => v.zone === activeZone);
+    }
+
+    function selectViewById(id, scrollTop = false) {
+      const idx = VIEWS.findIndex((v) => v.id === id);
+      if (idx < 0) return;
+      currentIdx = idx;
+      const v = VIEWS[idx];
+      document.getElementById('stage-title').textContent = v.title;
+      document.getElementById('stage-caption').textContent = v.caption;
+      imgDay.src = v.day;
+      imgNight.src = v.night;
+      compareBox.classList.toggle('square', v.id === 'plan_ortho');
+      document.querySelectorAll('#room-grid .card').forEach((c) => {
+        c.classList.toggle('selected', c.dataset.id === id);
+      });
+      if (scrollTop) {
+        compareBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      const list = filteredViews();
+      const pos = list.findIndex((v) => v.id === VIEWS[currentIdx].id);
+      const next = list[(pos - 1 + list.length) % list.length];
+      selectViewById(next.id);
+    });
+    document.getElementById('btn-next').addEventListener('click', () => {
+      const list = filteredViews();
+      const pos = list.findIndex((v) => v.id === VIEWS[currentIdx].id);
+      const next = list[(pos + 1) % list.length];
+      selectViewById(next.id);
+    });
+
+    // Lightbox modal
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbTitle = document.getElementById('lb-title');
+    const lbToggle = document.getElementById('lb-toggle');
+    let lbIsNight = false;
+
+    function openLightbox(view, night) {
+      lbIsNight = night;
+      lbTitle.textContent = `${view.title} — ${lbIsNight ? 'Night' : 'Daylight'}`;
+      lbImg.src = lbIsNight ? view.night : view.day;
+      lbToggle.textContent = lbIsNight ? 'Switch to Daylight' : 'Switch to Night';
+      lbToggle.onclick = () => openLightbox(view, !lbIsNight);
+      if (!lightbox.open) lightbox.showModal();
+    }
+
+    document.getElementById('btn-full').addEventListener('click', () => {
+      openLightbox(VIEWS[currentIdx], viewMode === 'night');
+    });
+
+    // Safari fallback for closedby="any" per Modern Web Guidance
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e, d) => {
+        const r = d.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let downOut = false;
+      lightbox.addEventListener('pointerdown', (e) => { downOut = outside(e, lightbox); });
+      lightbox.addEventListener('pointerup', (e) => { if (downOut && outside(e, lightbox)) lightbox.close(); });
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('room-grid');
+      grid.innerHTML = '';
+      for (const v of filteredViews()) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'card' + (VIEWS[currentIdx]?.id === v.id ? ' selected' : '');
+        btn.dataset.id = v.id;
+        btn.innerHTML = `
+          <img src="${v.day}" alt="${v.title}" loading="lazy" />
+          <div class="card-body">
+            <div class="card-zone">${v.zone}</div>
+            <div class="card-title">${v.title}</div>
+          </div>`;
+        btn.addEventListener('click', () => selectViewById(v.id, true));
+        grid.appendChild(btn);
+      }
+    }
+
+    // Zone filter pills
+    const filterRow = document.getElementById('zone-filters');
+    for (const z of ZONES) {
+      const chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'chip' + (z === 'All' ? ' active' : '');
+      const count = z === 'All' ? VIEWS.length : VIEWS.filter((v) => v.zone === z).length;
+      chip.textContent = `${z} (${count})`;
+      chip.addEventListener('click', () => {
+        activeZone = z;
+        document.querySelectorAll('#zone-filters .chip').forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        renderGrid();
+      });
+      filterRow.appendChild(chip);
+    }
+
+    // Closeups with independent Day/Evening comparison sliders
+    const closeupGrid = document.getElementById('closeup-grid');
+    for (const c of CLOSEUPS) {
+      const card = document.createElement('div');
+      card.className = 'closeup-card';
+      card.innerHTML = `
+        <div class="closeup-head">
+          <h3>${c.title}</h3>
+          <p>${c.caption}</p>
+        </div>
+        <div class="compare-box" style="--split:50%;">
+          <img src="${c.day}" alt="${c.title} day" loading="lazy" />
+          <img src="${c.night}" class="layer-night" alt="${c.title} evening" loading="lazy" />
+          <span class="compare-tag day">DAY</span>
+          <span class="compare-tag night">EVENING</span>
+          <input type="range" class="compare-range" min="0" max="100" value="50" aria-label="Compare ${c.title} day and evening" />
+          <div class="compare-divider"><div class="compare-knob" aria-hidden="true">↔</div></div>
+        </div>`;
+      const box = card.querySelector('.compare-box');
+      const rng = card.querySelector('.compare-range');
+      rng.addEventListener('input', () => box.style.setProperty('--split', rng.value + '%'));
+      closeupGrid.appendChild(card);
+    }
+
+    if (VIEWS.length) {
+      selectViewById(VIEWS[0].id);
+      renderGrid();
+    }
+  </script>
+</body>
+</html>
